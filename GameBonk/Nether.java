@@ -2,10 +2,14 @@ import greenfoot.*;
 
 public class Nether extends World
 {
+    
+    
     /**
      * Crea 3 filas de Pokémon: Garchomp, Gabite y Ginble.
      */
     public void createSouldyers()
+    
+    
     {
         for (int fila = 0; fila < 3; fila++)
         {
@@ -41,5 +45,8 @@ public class Nether extends World
         Player babyAdventurer = new Player();
         addObject(babyAdventurer, 0, 0);
         createSouldyers();
+        
+        
+        
     }
 }
