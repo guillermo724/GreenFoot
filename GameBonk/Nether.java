@@ -38,7 +38,7 @@ public class Nether extends World
     /**
      * Constructor del mundo Nether.
      */
-    public Nether()
+     public Nether()
     {
         super(1000, 700, 1);
 
@@ -47,6 +47,17 @@ public class Nether extends World
         createSouldyers();
         
         
+        createputa();
+    }
+    
+    private void createputa(){
+        addObject(new puta(), 10,10);
         
+    }
+    public void createRow(int x, int y){
+        for(int i = 0; i < 1; i++){
+            addObject(new puta(), x, y);
+            x +=50;
+        }
     }
 }
